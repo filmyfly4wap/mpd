@@ -7,9 +7,10 @@
       "name": "ILT20 Hindi",
       "stream_url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
       "cookie": "null",
-      "key_id": "371df2f8c5b84fdb83c2ef1460037740",
-      "key": "a12aba4fd8b8a07d4cf4612a70950aca",
-      "sonuxs":"null"
+      "cookie_expire":null,
+      "key_id": 371df2f8c5b84fdb83c2ef1460037740,
+      "key": a12aba4fd8b8a07d4cf4612a70950aca,
+      "sonuxs": null,
     },
 
     {
@@ -17,9 +18,10 @@
       "name": "ILT20 English",
       "stream_url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
       "cookie": "null",
-      "key_id": "0637430f67d3422cba290675f4e7fa42",
-      "key": "466be9b522ca65c153e913fab23ca2ee",
-      "sonuxs":"null"
+      "cookie_expire":null,
+      "key_id": 0637430f67d3422cba290675f4e7fa42,
+      "key": 466be9b522ca65c153e913fab23ca2ee,
+      "sonuxs": null,
     },
 
 
