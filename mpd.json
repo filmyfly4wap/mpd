@@ -1,6 +1,32 @@
 {
   
   "channels": [
+
+    {
+      "id": "HindiILT",
+      "name": "ILT20 Hindi",
+      "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+      "cookie": "",
+      "cookie_expire": 1790775855,
+      "key_id": "a12aba4fd8b8a07d4cf4612a70950aca",
+      "key": "371df2f8c5b84fdb83c2ef1460037740",
+      "keys":""
+    },
+
+    {
+      "id": "EnglishILT",
+      "name": "ILT20 English",
+      "stream_url": "",
+      "cookie": "",
+      "cookie_expire": 1790775855,
+      "key_id": "",
+      "key": "",
+      "keys":""
+    },
+
+
+
+    
     {
       "id": "Hindi",
       "name": "Star Sports 1 Hindi HD",
