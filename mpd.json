@@ -37,14 +37,21 @@
       "keys":""
     },
     {
-      "id": "English",
-      "name": "Star Sports 1 HD",
-      "stream_url": "",
-      "cookie": "",
-      "cookie_expire": 1790775855,
-      "key_id": "",
-      "key": "",
-      "keys":""
+      "id": "STEN1",
+      "name": "Sony Sports 1 HD",
+      "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/index.mpd",
+      "cookie": "__hdnea__=st=1796550486~exp=1796572086~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=28fa0bce1c42cdf4c7a07b6b0cfe18ccd394cb83ad4af404d18fb598a6739a3b",
+      "cookie_expire": 1796572086,
+      "cookie_expire_ist": "06 Dec 2026, 09:18:06 PM IST",
+      "key_id": null,
+      "key": null,
+      "keys": [
+        "3cd96ce073bb51428a454251943143b8:9cf359bd8e323b05248caacc2b4da6c9",
+        "4ad1bbe0ba195aceb58a6e5f1ee3cc6f:4804a8a9a97bb14b0488e08942ab85e3",
+        "b5185c603f4c5cb794d9dae1b55bce38:c019b2cd8c7944cc90b66cfce3b7132c",
+        "36ce7134ee6753beb5c0126e5c8cce02:c28f9b7c3c5d8b8416820173637770a4",
+        "8307b4c86cbc54e3a4a635b662e5a44a:41a0b587ea7e3bff24156ef9b27c87dc"
+      ]
     },
     {
       "id": "Tamil",
