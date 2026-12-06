@@ -15,12 +15,11 @@
     {
       "id": "EnglishILT",
       "name": "ILT20 English",
-      "stream_url": "",
-      "cookie": "",
-      "cookie_expire": 1790775855,
-      "key_id": "",
-      "key": "",
-      "keys":""
+      "stream_url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+      "cookie": "null",
+      "key_id": "0637430f67d3422cba290675f4e7fa42",
+      "key": "466be9b522ca65c153e913fab23ca2ee",
+      "sonuxs":""
     },
 
 
